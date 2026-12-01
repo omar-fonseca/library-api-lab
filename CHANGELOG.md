@@ -4,6 +4,8 @@ Formato simplificado, cambios reales y verificables.
 
 ## [Unreleased]
 
+- Modelo inicial de amenazas multiinstitución, controles y criterios de prueba (documentación asistida por IA; no implementado).
+
 - Especificación verificable de inventario, lectores, préstamos y aislamiento institucional (solo documentación, asistencia de IA).
 
 ### Documentación y planificación (2026-11-24)
