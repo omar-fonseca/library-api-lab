@@ -133,3 +133,7 @@ Esta bitácora explica los cambios en lenguaje humano para facilitar el estudio 
 ## 2026-11-27 — Requisitos de inventario y circulación
 
 **Necesidad:** evitar construir préstamos y multiinstitución con reglas ambiguas. **Cambio:** criterios de aceptación, invariantes, pruebas de concurrencia, reintentos y aislamiento, sin cambios de código o dependencias. **Origen:** documentación elaborada mediante automatización asistida por IA. **Validación:** condicionada al CI del PR.
+
+## 2026-12-01 — Modelo inicial de amenazas multiinstitución
+
+**Necesidad:** identificar riesgos y gates verificables antes de diseñar persistencia y autenticación. **Cambio:** modelo de amenazas con fronteras de confianza, ocho escenarios y pruebas de aislamiento, sesiones, privacidad y concurrencia; roadmap actualizado. **Origen:** análisis documental asistido por IA. **Validación:** pendiente de CI del PR; no se ha implementado seguridad ni realizado pentest.

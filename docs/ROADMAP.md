@@ -7,7 +7,8 @@
 - [x] PR #14 de filtros combinados integrado con CI satisfactorio.
 - [ ] Publicar y verificar README, visión, ADR y reglas de agentes actualizadas.
 - [x] Definir requisitos verificables de inventario y circulación ([criterios](requirements/REQUIREMENTS.md)).
-- [ ] Definir mapa de amenazas inicial y requisitos de identidad.
+- [x] Documentar mapa inicial de amenazas multiinstitución ([modelo](security/THREAT-MODEL.md)); controles y pruebas aún pendientes.
+- [ ] Definir matriz RBAC y estrategia de identidad antes de implementar.
 
 ## Fase 1 — Arquitectura y contratos
 - [ ] ADR para TypeScript/framework HTTP (mantener Node nativo si el beneficio no compensa).
